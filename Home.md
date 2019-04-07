@@ -1,1 +1,1 @@
-![](https://ibb.co/1KBxvVb)Welcome to the ptext wiki!
+[[https://github.com/efimromulon/repository/ptext/ptext/src/assets/text.png/octocat.png|alt=octocat]]
